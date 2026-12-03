@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joinville Volei</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-- Cabeçalho Joinville volei -->
+    <header class="cabeçalho">
+        <div class="container">
+            <h1>Joinville Volei</h1>
+            <p>Time catarisense para amantes de voleibol</p>
+            <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="#historia">História</a></li>
+          <li><a href="#conquistas">Títulos</a></li>
+          <li><a href="#comprar-ingressos">Comprar-Ingressos</a></li>
+        </ul>
+      </nav>
+        </div>
+    </header>
+
+    <!-- Conteudo principal -->
+    <main class="container"></main>
+
+    <!--Seção 1: História-->
+    <section id="historia" class="secao">
+        <h2>Joinville volei e sua Trajetória</h2>
+    <div class="sobre-joinville">
+        <div class="texto-sobre">
+            <p>
+                O Joinville Vôlei surgiu como um projeto profissional de vôlei masculino em Joinville (SC) por iniciativa do bicampeão olímpico Giovane Gávio, sendo registrado formalmente em agosto de 2020 como Associação de Vôlei Norte Catarinense. A criação do clube apoiou-se na Lei de Incentivo ao Esporte, no suporte do poder público municipal e na parceria com patrocinadores locais, com o objetivo de recolocar a cidade no cenário do vôlei profissional após anos sem uma equipe de destaque.
+            </p>
+            <p>
+                Tendo seus jogos mandantes em Joinville, no ginásio Centro Eventos Cau Hansen.
+            </p>
+        </div>
+        <figure><img src="img/joinville volei.png" alt="escudo joinville" height="300" width="300">
+        </figure>
+    </div>
+    </section>
+
+    <!--Seção 2: Titulos-->
+    <section id="titulos" class="secao">
+        <h2>Prateleira dos títulos</h2>
+        <ul class="lista-titulos">
+            <li><strong>Superliga C:</strong> Campeão em 2022 🥇</li>
+            <li><strong>Superliga B:</strong> Campeão em 2023 🥇</li>
+            <li><strong>Superliga A:</strong> Semi-Finalista na temporada 23/24, em seu primeiro ano na superliga A.</li>
+            <li><strong>Copa do Brasil:</strong> Vice-Campeão na temporada 24/25, com uma campanha inédita. 🥈</li>
+            <li><strong>Campeonato Catarinense:</strong> 3 vezes campeão, em 2023, 2024, e 2025. 🥇</li>
+            <li><strong>Copa joinville volei:</strong> Campeão em 2024. 🥇</li>
+        </ul>
+    </section>
+
+    <!--Seção 3: Compra de ingressos.-->
+    <section id="compra-ingressos" class="secao">
+        <h2>Compra de Ingressos</h2>
+  <p>Garanta o seu ingresso para o próximo jogo do Joinville Volei!</p>
+
+  <form id="form-ingressos">
+    <p>
+      <label for="nome-torcedor">Nome do torcedor(a):</label>
+      <input type="text" id="nome-torcedor" placeholder="Ex: Gabriel Silva" required>
+    </p>
+
+    <p>
+      <label for="setor-ingresso">Setor do ginásio:</label>
+      <select id="setor-ingresso">
+        <option value="40">Arquibancada - R$ 40,00</option>
+        <option value="60">Cadeiras Beira da Quadra - R$ 60,00</option>
+        <option value="100">Camarote / VIP - R$ 100,00</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="qtd-ingressos">Quantidade de ingressos (1 a 10):</label>
+      <input type="number" id="qtd-ingressos" min="1" max="10" placeholder="Ex: 2" value="1" required>
+    </p>
+
+    <button type="submit">Comprar Ingressos</button>
+  </form>
+
+  <p id="resultado-compra"></p>
+    </section>
+    
+
+
+</body>
+</html>
