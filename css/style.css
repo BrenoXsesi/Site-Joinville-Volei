@@ -1,0 +1,181 @@
+/* Variáveis de cores do Joinville Vôlei */
+:root {
+  --azul-escuro: #0b2c5d;
+  --azul-principal: #144b9c;
+  --verde-principal: #168a46;
+  --verde-hover: #116e37;
+  --branco: #ffffff;
+  --fundo-claro: #f3f7fb;
+  --texto: #1e293b;
+  --borda: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--fundo-claro);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Cabeçalho */
+.cabeçalho {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-principal));
+  color: var(--branco);
+  padding: 28px 0;
+  border-bottom: 4px solid var(--verde-principal);
+}
+
+.cabeçalho h1 {
+  font-size: 2rem;
+  margin-bottom: 4px;
+}
+
+.cabeçalho p {
+  color: #e2e8f0;
+  margin-bottom: 16px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.menu a {
+  display: inline-block;
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 14px;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.12);
+  transition: background-color 0.2s;
+}
+
+.menu a:hover {
+  background-color: var(--verde-principal);
+}
+
+/* Seções */
+.secao {
+  background-color: var(--branco);
+  margin: 24px 0;
+  padding: 24px;
+  border-radius: 8px;
+  border-left: 5px solid var(--azul-principal);
+  box-shadow: 0 2px 8px rgba(11, 44, 93, 0.06);
+}
+
+.secao h2 {
+  color: var(--azul-escuro);
+  margin-bottom: 14px;
+  font-size: 1.4rem;
+}
+
+/* Seção 1: História */
+.sobre-joinville {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.texto-sobre p {
+  margin-bottom: 12px;
+}
+
+.sobre-joinville img {
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* Seção 2: Títulos */
+.lista-titulos {
+  list-style: none;
+}
+
+.lista-titulos li {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.lista-titulos li:last-child {
+  border-bottom: none;
+}
+
+.lista-titulos strong {
+  color: var(--verde-principal);
+}
+
+/* Seção 3: Compra de Ingressos */
+#form-ingressos p {
+  margin-bottom: 14px;
+}
+
+#form-ingressos label {
+  display: block;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  margin-bottom: 4px;
+}
+
+#form-ingressos input,
+#form-ingressos select {
+  width: 100%;
+  max-width: 420px;
+  padding: 9px 12px;
+  border: 1px solid var(--borda);
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+#form-ingressos input:focus,
+#form-ingressos select:focus {
+  outline: none;
+  border-color: var(--azul-principal);
+}
+
+#form-ingressos button {
+  background-color: var(--verde-principal);
+  color: var(--branco);
+  border: none;
+  padding: 11px 22px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#form-ingressos button:hover {
+  background-color: var(--verde-hover);
+}
+
+#resultado-compra {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 6px;
+  background-color: #ecfdf3;
+  border: 1px solid var(--verde-principal);
+  color: #14532d;
+  display: none;
+}
+
+/* Responsivo simples para telas menores */
+@media (max-width: 650px) {
+  .sobre-joinville {
+    flex-direction: column;
+    text-align: center;
+  }
+}
