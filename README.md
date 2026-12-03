@@ -17,7 +17,7 @@ Página web simples e responsiva dedicada ao **Joinville Vôlei**, com informaç
 
 ## Estrutura de pastas
 
-```text
+
 joinville-volei/
 ├── css/
 │   └── style.css
