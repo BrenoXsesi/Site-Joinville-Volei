@@ -1,181 +1,335 @@
-/* Variáveis de cores do Joinville Vôlei */
+/* Paleta de cores do Joinville Vôlei */
 :root {
-  --azul-escuro: #0b2c5d;
-  --azul-principal: #144b9c;
-  --verde-principal: #168a46;
-  --verde-hover: #116e37;
+  --azul-profundo: #08234a;
+  --azul-clube: #0f4c9c;
+  --azul-claro: #e8f1fc;
+  --verde-clube: #148543;
+  --verde-escuro: #0e6632;
+  --verde-suave: #eaf7ef;
   --branco: #ffffff;
-  --fundo-claro: #f3f7fb;
-  --texto: #1e293b;
+  --cinza-fundo: #f4f7fb;
+  --texto-principal: #1e293b;
+  --texto-suave: #475569;
   --borda: #cbd5e1;
+  --sombra-card: 0 8px 24px rgba(8, 35, 74, 0.08);
 }
 
+/* Reset e base */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: var(--fundo-claro);
-  color: var(--texto);
-  line-height: 1.6;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: var(--cinza-fundo);
+  color: var(--texto-principal);
+  line-height: 1.65;
 }
 
 .container {
-  max-width: 900px;
+  max-width: 920px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 /* Cabeçalho */
 .cabeçalho {
-  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-principal));
+  background: linear-gradient(120deg, var(--azul-profundo) 0%, var(--azul-clube) 75%, var(--verde-clube) 135%);
   color: var(--branco);
-  padding: 28px 0;
-  border-bottom: 4px solid var(--verde-principal);
+  padding: 34px 0 30px;
+  border-bottom: 5px solid var(--verde-clube);
+  box-shadow: 0 4px 16px rgba(8, 35, 74, 0.15);
 }
 
 .cabeçalho h1 {
-  font-size: 2rem;
+  font-size: 2.2rem;
+  letter-spacing: 0.4px;
   margin-bottom: 4px;
 }
 
 .cabeçalho p {
-  color: #e2e8f0;
-  margin-bottom: 16px;
+  color: var(--azul-claro);
+  font-size: 1rem;
+  margin-bottom: 18px;
 }
 
 .menu {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 10px;
 }
 
 .menu a {
   display: inline-block;
   color: var(--branco);
   text-decoration: none;
-  font-weight: bold;
-  padding: 6px 14px;
-  border-radius: 5px;
-  background-color: rgba(255, 255, 255, 0.12);
-  transition: background-color 0.2s;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .menu a:hover {
-  background-color: var(--verde-principal);
+  background-color: var(--verde-clube);
+  border-color: var(--branco);
+  transform: translateY(-1px);
 }
 
-/* Seções */
+/* Secções */
 .secao {
   background-color: var(--branco);
-  margin: 24px 0;
-  padding: 24px;
-  border-radius: 8px;
-  border-left: 5px solid var(--azul-principal);
-  box-shadow: 0 2px 8px rgba(11, 44, 93, 0.06);
+  margin: 26px 0;
+  padding: 28px;
+  border-radius: 12px;
+  border-top: 4px solid var(--azul-clube);
+  box-shadow: var(--sombra-card);
 }
 
 .secao h2 {
-  color: var(--azul-escuro);
-  margin-bottom: 14px;
-  font-size: 1.4rem;
+  color: var(--azul-profundo);
+  font-size: 1.45rem;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--azul-claro);
 }
 
-/* Seção 1: História */
+/* Secção 1: História */
 .sobre-joinville {
   display: flex;
   align-items: center;
-  gap: 24px;
+  justify-content: space-between;
+  gap: 28px;
 }
 
 .texto-sobre p {
+  color: var(--texto-principal);
   margin-bottom: 12px;
 }
 
-.sobre-joinville img {
-  border-radius: 8px;
-  object-fit: contain;
+.texto-sobre p:last-child {
+  margin-bottom: 0;
 }
 
-/* Seção 2: Títulos */
+.sobre-joinville figure {
+  flex-shrink: 0;
+  background-color: var(--azul-claro);
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #d4e4f7;
+}
+
+.sobre-joinville img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Secção 2: Títulos */
 .lista-titulos {
   list-style: none;
+  display: grid;
+  gap: 10px;
 }
 
 .lista-titulos li {
-  padding: 10px 12px;
-  border-bottom: 1px solid #e2e8f0;
+  background-color: var(--cinza-fundo);
+  padding: 12px 16px;
+  border-radius: 8px;
+  border-left: 4px solid var(--verde-clube);
+  transition: background-color 0.2s ease;
 }
 
-.lista-titulos li:last-child {
-  border-bottom: none;
+.lista-titulos li:hover {
+  background-color: var(--verde-suave);
 }
 
 .lista-titulos strong {
-  color: var(--verde-principal);
+  color: var(--azul-profundo);
 }
 
-/* Seção 3: Compra de Ingressos */
+/* Secção 3: Compra de ingressos */
+#compra-ingressos {
+  border-top-color: var(--verde-clube);
+}
+
+#compra-ingressos > p {
+  color: var(--texto-suave);
+  margin-bottom: 18px;
+}
+
+#form-ingressos {
+  background-color: var(--cinza-fundo);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #dce6f2;
+  max-width: 480px;
+}
+
 #form-ingressos p {
-  margin-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+#form-ingressos p:last-of-type {
+  margin-bottom: 0;
 }
 
 #form-ingressos label {
   display: block;
-  font-weight: bold;
-  color: var(--azul-escuro);
-  margin-bottom: 4px;
+  font-weight: 700;
+  color: var(--azul-profundo);
+  margin-bottom: 6px;
+  font-size: 0.95rem;
 }
 
 #form-ingressos input,
 #form-ingressos select {
   width: 100%;
-  max-width: 420px;
-  padding: 9px 12px;
-  border: 1px solid var(--borda);
-  border-radius: 5px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--borda);
+  border-radius: 8px;
   font-size: 1rem;
+  color: var(--texto-principal);
+  background-color: var(--branco);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 #form-ingressos input:focus,
 #form-ingressos select:focus {
   outline: none;
-  border-color: var(--azul-principal);
+  border-color: var(--azul-clube);
+  box-shadow: 0 0 0 3px rgba(15, 76, 156, 0.16);
 }
 
 #form-ingressos button {
-  background-color: var(--verde-principal);
+  width: 100%;
+  background-color: var(--verde-clube);
   color: var(--branco);
   border: none;
-  padding: 11px 22px;
+  padding: 12px 24px;
   font-size: 1rem;
-  font-weight: bold;
-  border-radius: 5px;
+  font-weight: 700;
+  border-radius: 8px;
   cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
 #form-ingressos button:hover {
-  background-color: var(--verde-hover);
+  background-color: var(--verde-escuro);
+  transform: translateY(-1px);
+}
+
+#form-ingressos button:active {
+  transform: translateY(0);
 }
 
 #resultado-compra {
-  margin-top: 16px;
-  padding: 14px;
-  border-radius: 6px;
-  background-color: #ecfdf3;
-  border: 1px solid var(--verde-principal);
-  color: #14532d;
+  margin-top: 18px;
+  max-width: 480px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background-color: var(--verde-suave);
+  border: 1.5px solid var(--verde-clube);
+  color: var(--verde-escuro);
+  font-size: 0.98rem;
+  line-height: 1.55;
   display: none;
 }
 
-/* Responsivo simples para telas menores */
-@media (max-width: 650px) {
+/* Secção 1: História */
+.sobre-joinville {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  max-width: 100%;
+  margin: 0;
+}
+
+/* Responsividade para celular */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .cabeçalho {
+    padding: 22px 0;
+  }
+
+  .cabeçalho h1 {
+    font-size: 1.65rem;
+  }
+
+  .menu {
+    gap: 8px;
+  }
+
+  .menu a {
+    padding: 7px 12px;
+    font-size: 0.9rem;
+  }
+
+  .secao {
+    padding: 18px 16px;
+    margin: 16px 0;
+    border-radius: 10px;
+  }
+
   .sobre-joinville {
     flex-direction: column;
-    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .sobre-joinville .texto-sobre {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+    text-align: left;
+  }
+
+  .sobre-joinville figure {
+    width: 100%;
+    max-width: 240px;
+    margin: 0 auto;
+    padding: 12px;
+  }
+
+  .sobre-joinville img {
+    width: 100%;
+    height: auto;
+  }
+
+  .lista-titulos li {
+    padding: 10px 12px;
+    font-size: 0.95rem;
+  }
+
+  #form-ingressos,
+  #resultado-compra {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  #form-ingressos input,
+  #form-ingressos select,
+  #form-ingressos button {
+    width: 100%;
+    max-width: 100%;
   }
 }
